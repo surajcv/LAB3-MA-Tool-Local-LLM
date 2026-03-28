@@ -1,0 +1,7 @@
+google-adk
+litellm
+lmstudio
+openai
+dotenv
+requests
+timezonefinder
